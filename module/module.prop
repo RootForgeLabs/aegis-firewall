@@ -1,0 +1,6 @@
+id=aegis_firewall
+name=AEGIS // FIREWALL
+version=v1.0.1
+versionCode=101
+author=RootForgeLabs
+description=Kernel-level per-app firewall with WebUI. Wi-Fi, mobile, VPN, LAN and roaming rules, per-app host rules, screen-off blocking, live connections.
